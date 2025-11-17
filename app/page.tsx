@@ -124,7 +124,7 @@ export default function HeroSectionOne() {
 
       <div className="px-4 py-10 md:py-20">
         <h1 className="relative z-10 mx-auto max-w-4xl text-center text-2xl font-bold text-slate-700 md:text-4xl lg:text-7xl dark:text-slate-300">
-          {"Empower Healthcare with Medi Voice AI".split(" ").map((word, index) => (
+          {"Empower Healthcare with Prescripto AI".split(" ").map((word, index) => (
             <motion.span
               key={index}
               initial={{ opacity: 0, filter: "blur(4px)", y: 10 }}
@@ -147,7 +147,7 @@ export default function HeroSectionOne() {
           transition={{ duration: 0.3, delay: 0.8 }}
           className="relative z-10 mx-auto max-w-xl py-4 text-center text-lg font-normal text-neutral-600 dark:text-neutral-400"
         >
-          Medi Voice AI is your smart medical companion. Get personalized reports, medicine suggestions, and health precautions by talking to expert AI doctors for every part of the body — anytime, anywhere.
+          Prescripto AI is your smart medical companion. Get personalized reports, medicine suggestions, and health precautions by talking to expert AI doctors for every part of the body — anytime, anywhere.
         </motion.p>
 
         <Link href={"/sign-in"} >
@@ -179,7 +179,7 @@ const Navbar = () => {
     <nav className="flex items-center justify-between border-t border-b border-neutral-200 px-4 sm:px-6 md:px-10 lg:px-20 py-2 dark:border-neutral-800 bg-white w-full">
       {/* Logo on far left */}
       <Link href="/">
-        <Image src="/logo1.png" alt="logo" width={120} height={40} />
+        <Image src="/logo.svg" alt="logo" width={120} height={40} />
       </Link>
 
       {/* Right side buttons aligned to the right */}
@@ -212,7 +212,7 @@ export const Footer = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
         {/* Section 1: About Medi Voice AI */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left">
-          <h3 className="text-xl font-bold text-purple-300 mb-4">Medi Voice AI</h3>
+          <h3 className="text-xl font-bold text-purple-300 mb-4">Prescripto AI</h3>
           <p className="text-sm text-gray-300 leading-relaxed max-w-xs">
             Your intelligent health companion, providing instant AI-powered health reports, medicine suggestions, and 24/7 voice assistance.
           </p>
@@ -279,7 +279,7 @@ export const Footer = () => {
       {/* Bottom section: Copyright & Social Media */}
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-sm text-gray-400">
         <p className="mb-4 sm:mb-0 text-center sm:text-left">
-          &copy; {new Date().getFullYear()} Medi Voice AI. All rights reserved.
+          &copy; {new Date().getFullYear()} Prescripto AI. All rights reserved.
         </p>
         <div className="flex space-x-6">
           {/* Social Media Icons - using placeholder divs for simplicity */}

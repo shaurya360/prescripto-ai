@@ -17,7 +17,7 @@ const menuOptions = [
   },
   {
     id: 3,
-    name: "MediVoice Pro",
+    name: "Prescripto Pro",
     path: "/dashboard/billing",
   },
   {
@@ -35,7 +35,7 @@ const AppHeader = () => {
     <div className="relative flex items-center justify-between shadow px-4 md:px-20 lg:px-40 py-4 bg-white w-full">
       {/* Logo on left */}
       <Link href="/">
-        <Image src="/logo1.png" alt="logo" width={140} height={600} />
+        <Image src="/logo.svg" alt="logo" width={140} height={600} />
       </Link>
 
       {/* Desktop Menu */}
